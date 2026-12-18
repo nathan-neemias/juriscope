@@ -4,6 +4,8 @@ Prazos processuais sem planilha. O Juriscope lê as intimações do Diário de J
 
 Projeto autoral de [Nathan Neemias](https://github.com/nathan-neemias) para mostrar como penso produto. **Todos os dados são fictícios.**
 
+Veja rodando, como vídeo e em tela cheia, em [nathanneemias.netlify.app](https://nathanneemias.netlify.app/#sistemas).
+
 ![Juriscope lendo uma intimação do TRF4](docs/tela.png)
 
 ## O que funciona
